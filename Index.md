@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Uncategorized
+- [Check if Date is Valid](./GeeksForGeeks/Easy/Check%20if%20Date%20is%20Valid) - *Easy*
 - [The FizzBuzz Program](./GeeksForGeeks/Easy/The%20FizzBuzz%20Program) - *Easy*
 - [Decision Making](./GeeksForGeeks/Easy/Decision%20Making) - *Easy*
 
