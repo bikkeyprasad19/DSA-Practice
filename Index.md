@@ -8,3 +8,6 @@ All solved problems organized by pattern/category.
 
 ## switch statement
 - [Switch Statement](./GeeksForGeeks/Easy/Switch%20Statement) - *Easy*
+
+## decision making
+- [Vowel or Not](./GeeksForGeeks/Easy/Vowel%20or%20Not) - *Easy*
