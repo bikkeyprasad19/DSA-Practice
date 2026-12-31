@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Uncategorized
+- [The FizzBuzz Program](./GeeksForGeeks/Easy/The%20FizzBuzz%20Program) - *Easy*
 - [Decision Making](./GeeksForGeeks/Easy/Decision%20Making) - *Easy*
 
 ## switch statement
