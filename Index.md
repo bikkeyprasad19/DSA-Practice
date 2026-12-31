@@ -11,5 +11,6 @@ All solved problems organized by pattern/category.
 - [Switch Statement](./GeeksForGeeks/Easy/Switch%20Statement) - *Easy*
 
 ## decision making
+- [Exact n Coins After 0 or More Buyings](./GeeksForGeeks/Easy/Exact%20n%20Coins%20After%200%20or%20More%20Buyings) - *Easy*
 - [Even Odd Game](./GeeksForGeeks/Easy/Even%20Odd%20Game) - *Easy*
 - [Vowel or Not](./GeeksForGeeks/Easy/Vowel%20or%20Not) - *Easy*
