@@ -1,0 +1,7 @@
+#  Master Index
+
+All solved problems organized by pattern/category.
+
+
+## Uncategorized
+- [Decision Making](./GeeksForGeeks/Easy/Decision%20Making) - *Easy*
